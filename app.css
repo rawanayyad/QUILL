@@ -1,0 +1,216 @@
+ /*
+
+        -----------TYPOGRAPHY----------
+        FONT-SIZES
+        12px / 16px / 20px / 24px / 32px / 40px / 48px / 62px
+
+        FONT-WEIGHT
+        400 / 700
+
+        LINE-HEIGHTS
+        1.2 / 1.5
+
+        LETTER SPACING
+        0 / -2PX
+
+        FONT FAMILY
+        Poppins
+
+        -----------COLORS----------
+
+        PRIMARY
+        Base: #339af0 (Sky Blue)
+        Tint: #d0ebff (Arctic)
+        Shade: #1c7ed6 (Deep sea)
+
+        SECONDARY
+        Base: #9775fa (lavender)
+        Tint: #e5dbff (Moon ligh Iris)
+        Shade: #7048e8 (Volvet Night)
+
+        TERTIARY
+        Base: #ff922b (Pumpkin)
+        Tint: #ffe8cc (Dawn)
+        Shade: #f76707 (Lava)
+
+        GRAY
+        Base: #495057 (Slate)
+        Tint: #f1f3f5 (Pebble)
+        Shade: #212529 (Graphity)
+        White: #ffffff (White)
+        Black: #000000 (Black)
+
+ */
+ /* --------------------- GLOBEL STYLES --------------------- */
+
+ /* Add in universal selector to remove defult spacing properties*/
+
+ body{
+    font-family: 'Poppins',sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #495057;
+}
+
+ h1 ,h2, h3, h4, h5{
+    font-weight: 700;
+    letter-spacing: -2px;
+    color: #212529;
+    line-height: 1.2;
+
+ }
+
+h1{
+    font-size: 62px;
+
+}
+
+h2{
+    font-size: 48px;
+}
+
+h3{
+    font-size: 40px;
+}
+
+h4{
+    font-size: 32px;
+}
+
+h5{
+    font-size: 24px;
+}
+
+p{
+    font-size: 20px;
+}
+
+a{
+    text-decoration: none;
+    font-size: 16px;
+}
+
+ul{
+    list-style: none;
+      color: #4b45b3
+}
+
+.logo{
+    width: 100px;
+    object-fit: cover;
+    
+}
+.small-text{
+    font-size: 12px;
+}
+
+ /* --------------------- COMPONENT --------------------- */
+.btn{
+    font-weight: 400;
+    font-family: 'Poppins',sans-serif;
+    font-size: 16px; 
+    text-decoration: none;
+    padding:15px 30px;
+}
+
+.btn-primery:link, .btn-primery:visited{
+    color: #ffffff;
+    background-color: #339af0;
+    border: 2px solid #339af0;;
+}
+
+.btn-primery:hover,.btn-primery:active{
+    color: #ffffff;
+    background-color: #1c7ed6 ;
+    border: 2px solid #1c7ed6;
+}
+
+.btn-primery-outline:link, .btn-primery-outline:visited{
+    color: #339af0;
+    background-color: #ffffff;
+    border: 2px solid #339af0;;
+}
+
+.btn-primery-outline:hover, btn-primery-outline:active{
+    color: #1c7ed6;
+    background-color: #ffffff;
+    border: 2px solid #1c7ed6;
+}
+.btn-secondery:link, .btn-secondery:visited{
+    color: #ffffff;
+    background-color: #9775fa;
+    border: 2px solid #9775fa;
+}
+
+.btn-secondery:hover,.btn-secondery:active{
+    color: #ffffff;
+    background-color: #7048e8;
+    border: 2px solid #7048e8;
+}
+
+.highlight{
+    color: #ffffff;
+    padding: 5px 10px;
+}
+
+.highlight-primary{
+    background-color: #339af0;
+}
+
+.highlight-secondery{
+    background-color: #9775fa;
+}
+
+.highlight-tertiary{
+    background-color: #ff922b;
+}
+
+.logo-md{
+    width: 100px;
+}
+
+.logo-sm{
+    width: 80px;
+}
+
+/* --------------------- SECTIONS --------------------- */
+
+/*--------- HERO SECTION ----------*/
+.hero-section{
+    text-align: center;
+}
+
+/*--------- FEATURES SECTION ----------*/
+.features-main-heading{
+    text-align: center;
+}
+
+.features-img{
+    width: 400px;
+}
+
+
+/*--------- FEATURES SECTION ----------*/
+/*.cta-section{
+    text-align: center;
+    background-color: #339af0;
+    width: 1000px;
+}*/
+
+.cta-card {
+    text-align: center;
+     background-color: #339af0;
+     width: 1000px;
+     padding: 100px 200px;
+}
+
+/*--------------------- FOOTER SECTON -----------------*/
+
+.footer{
+    text-align: center;
+}
+
+
+.social-icons{
+    width: 20px;
+}
